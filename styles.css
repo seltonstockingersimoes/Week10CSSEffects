@@ -1,0 +1,64 @@
+/* styles.css */
+
+/* Image Effect: The image will slowly scale up and down continuously */
+.animated-image {
+    width: 300px;
+    transition: transform 0.5s ease-in-out;
+    animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+/* Button Effect: Button changes color and slightly moves up on hover */
+.animated-button {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.animated-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-5px);
+}
+
+/* Link hover color effect: changes to #FFA500 */
+.hover-link {
+    color: #0000EE;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.hover-link:hover {
+    color: #FFA500;
+}
+
+/* Basic page layout */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header, footer {
+    background-color: #222;
+    color: white;
+    padding: 20px 0;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+footer a {
+    color: #FFA500;
+    text-decoration: none;
+}
